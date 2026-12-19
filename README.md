@@ -1,3 +1,27 @@
+# DeepFetch AI
+
+AI-assisted document search and analysis
+
+[Live demo](https://deep-fetch-ai.vercel.app/) · [Requirements](requirements.md) · [Design](design.md)
+
+## Overview
+
+The requirements describe document uploads, natural-language search, search history, notifications and analytics. The design outlines a Next.js frontend, Firebase services and an AI assistant.
+
+The documents describe intended behavior; check the implementation and configuration before relying on a feature.
+
+## Stack
+
+Next.js 15 · React 19 · TypeScript · Firebase
+
+## Local development
+
+Use Node.js 20 or later and pnpm. The repository includes a pnpm lockfile.
+
+Clone with `git clone https://github.com/RajmaPlAyZ/DeepFetchAI.git`, then run `cd DeepFetchAI`, `pnpm install` and `pnpm dev`.
+
+Firebase and AI-backed workflows may need service configuration. See the design document for the proposed architecture and integrations.
+
 # Requirements Document
 
 ## Introduction
